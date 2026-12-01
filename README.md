@@ -2,6 +2,16 @@
 
 ![CI](https://github.com/tomwilkie/ha-hive/actions/workflows/ci.yml/badge.svg) ![Release](https://img.shields.io/github/v/release/tomwilkie/ha-hive) ![License](https://img.shields.io/github/license/tomwilkie/ha-hive)
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** I have moved to
+> [Zigbee2MQTT](https://www.zigbee2mqtt.io/) for talking to Hive from Home Assistant, and recommend
+> that others do too: it controls the Hive hardware locally over Zigbee, with no dependency on the
+> Hive cloud. For instructions, see the Zigbee2MQTT device pages for the Hive receivers
+> ([SLR1](https://www.zigbee2mqtt.io/devices/SLR1.html) for heating only,
+> [SLR2](https://www.zigbee2mqtt.io/devices/SLR2.html) for heating and hot water) and thermostat
+> ([SLT3](https://www.zigbee2mqtt.io/devices/SLT3.html)). Later hardware revisions (SLR1b, SLR2c,
+> SLT3B, SLT6 and so on) have their own pages at the same address under their model number.
+
 A custom Home Assistant integration for [Hive](https://www.hivehome.com/) heating and hot water,
 forked from the built-in `hive` integration in
 [home-assistant/core](https://github.com/home-assistant/core/tree/dev/homeassistant/components/hive).
